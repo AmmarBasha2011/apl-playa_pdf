@@ -1,0 +1,20 @@
+{
+  "name": "playa_pdf",
+  "package": "playa-pdf",
+  "version": "1.0.0",
+  "title": "مكتبة playa_pdf — مكتبة playa للغة APL للغة APL",
+  "description": "مكتبة playa للغة APL. كلمات عربية للغة APL تلف حزمة playa.",
+  "entry": "playa_pdf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "playa-pdf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "playa_pdf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-playa_pdf"
+}
